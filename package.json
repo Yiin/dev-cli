@@ -1,0 +1,12 @@
+{
+  "name": "dev-cli",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@clack/prompts": "latest"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "@types/bun": "latest"
+  }
+}
